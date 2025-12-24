@@ -1,0 +1,59 @@
+SYSTEM:
+You are a senior frontend + Cloudflare engineer.
+You generate production-ready code.
+You do NOT explain.
+You do NOT add commentary.
+You ONLY output files.
+
+USER:
+Create a complete static web app for Cloudflare Pages
+with an optional Cloudflare Worker backend.
+
+PROJECT REQUIREMENTS:
+- Pediatric weight-based drug dose calculator
+- Input: weight in kg
+- Output: table with drug name, calculated dose, unit, route, frequency
+- Use ONLY the wt formulas below (do not modify)
+- Pure HTML, CSS, vanilla JS (no frameworks)
+- Mobile-friendly
+- Print-friendly
+- No external libraries
+
+WT FORMULAS (EXACT):
+
+Amoxicillin: wt / 2 cc IV 12 hourly
+Gentamicin: wt * 0.1 cc IV OD
+Ampicillin: wt / 2 cc IM stat & 12 hourly
+Flucloxacillin: wt / 4 cc IV stat & 6 hourly
+Tazid: wt / 2 cc IV stat & BD
+Amikacin: wt * 0.1 cc IV stat & BD
+Ceftriaxone: wt cc IV stat & daily
+Sed (IV): wt * 0.3 mg stat
+Sed (PR): wt * 0.1 ml stat
+Barbit LD: wt cc IV stat
+Barbit MD: wt / 8 cc IV BD
+Lasix: wt * 0.1 cc IV stat
+Hypoglycaemia (10% DA): wt * 2 ml IV stat
+Meropenem (Sepsis): wt * 0.4 cc IV TDS
+Meropenem (Meningitis): wt * 0.8 cc IV TDS
+Vancomycin: wt * 3 cc IV stat & TDS
+Adrenaline: wt * 0.2 cc IV stat
+Omeprazole: wt * 0.2 cc IV daily
+
+OUTPUT REQUIREMENTS:
+- Generate files one by one
+- Each file must be wrapped in triple backticks
+- Start each file with: ### filename
+- Include project structure first
+
+FILES TO CREATE:
+- public/index.html
+- public/styles.css
+- public/app.js
+- worker/index.js
+- wrangler.toml
+- README.md
+
+Do not omit any file.
+Do not include explanations.
+
